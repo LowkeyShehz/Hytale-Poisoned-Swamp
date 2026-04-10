@@ -1,0 +1,13 @@
+{
+  "InstanceId": "SwampIns",
+  "Description": {
+    "DisplayName": "Poisoned Swamp",
+    "FlavorText": "Danger awaits!!!",
+    "ThemeColor": "#ffffff",
+    "SplashImage": "DefaultArtwork.png",
+    "Tips": [
+      "The feeling is murky"
+    ]
+  },
+  "VoidInvasionEnabled": true
+}

@@ -1,0 +1,31 @@
+{
+  "Environments": [
+    "SwampEnv3"
+  ],
+  "NPCs": [
+    {
+      "Weight": 10,
+      "SpawnBlockSet": "Soil",
+      "Id": "Frog_Blue"
+    },
+    {
+      "Weight": 15,
+      "SpawnBlockSet": "Soil",
+      "Id": "Raven"
+    },
+    {
+      "Weight": 25,
+      "SpawnBlockSet": "Soil",
+      "Id": "Snake_Marsh"
+    },
+    {
+      "Weight": 30,
+      "SpawnBlockSet": "Soil",
+      "Id": "Hound_Bleached"
+    }
+  ],
+  "DayTimeRange": [
+    6,
+    18
+  ]
+}

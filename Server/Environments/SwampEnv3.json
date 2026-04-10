@@ -1,0 +1,155 @@
+{
+  "WaterTint": "#cf3232",
+  "SpawnDensity": 1,
+  "Tags": {
+    "Portals": [
+      "Hedera"
+    ]
+  },
+  "WeatherForecasts": {
+    "0": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "1": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "2": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "3": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "4": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "5": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "6": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "7": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "8": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "9": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "10": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "11": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "12": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "13": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "14": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "15": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "16": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "17": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "18": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "19": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "20": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "21": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "22": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ],
+    "23": [
+      {
+        "WeatherId": "SPW3",
+        "Weight": 0
+      }
+    ]
+  }
+}
